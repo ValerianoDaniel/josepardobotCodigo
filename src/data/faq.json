@@ -1,0 +1,26 @@
+{
+    "title": "❓ Preguntas Frecuentes",
+
+    "questions": [
+        {
+            "question": "🎓 ¿Cuánto dura una carrera?",
+            "answer": "Todas nuestras carreras profesionales tienen una duración de 3 años académicos."
+        },
+        {
+            "question": "🏛 ¿El Instituto José Pardo es público?",
+            "answer": "Sí. El Instituto José Pardo es un Instituto de Educación Superior Tecnológico Público."
+        },
+        {
+            "question": "📝 ¿Hay examen de admisión?",
+            "answer": "Sí. El proceso de admisión contempla una evaluación según el cronograma establecido."
+        },
+        {
+            "question": "📜 ¿Obtendré un título profesional?",
+            "answer": "Sí. Al culminar satisfactoriamente la carrera obtendrás el título de Profesional Técnico."
+        },
+        {
+            "question": "💼 ¿Las carreras tienen salida laboral?",
+            "answer": "Sí. Todas las carreras están orientadas al sector productivo e industrial, facilitando la inserción laboral."
+        }
+    ]
+}

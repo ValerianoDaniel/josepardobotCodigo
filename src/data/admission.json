@@ -1,0 +1,43 @@
+{
+  "title": "📝 Admisión",
+
+  "requirements": {
+    "title": "📄 Requisitos",
+    "items": [
+      "Copia de DNI",
+      "Certificado de estudios secundarios",
+      "Fotos tamaño carnet",
+      "Pago por derecho de admisión"
+    ]
+  },
+
+  "schedule": {
+    "title": "📅 Cronograma",
+    "inscriptions": "Julio - Agosto 2027",
+    "exam": "Septiembre 2027",
+    "results": "Octubre 2027"
+  },
+
+  "registration": {
+    "title": "📝 Proceso de inscripción",
+    "description": "La inscripción se realiza en línea a través de la página web oficial del Instituto José Pardo."
+  },
+
+  "modalities": {
+    "title": "🎓 Modalidades de ingreso",
+    "items": [
+      {
+        "type": "Ordinaria",
+        "description": "Proceso regular con evaluación integral de competencias, aptitudes y conocimientos."
+      },
+      {
+        "type": "Exoneración",
+        "description": "Para deportistas calificados, estudiantes con alto rendimiento académico y jóvenes con Servicio Militar Voluntario."
+      },
+      {
+        "type": "Ingreso Extraordinario",
+        "description": "Autorizado por el MINEDU para programas especiales, becas o convenios institucionales."
+      }
+    ]
+  }
+}

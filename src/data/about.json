@@ -1,0 +1,47 @@
+{
+  "title": "🏫 Conoce nuestro Instituto",
+
+  "history": {
+    "title": "📜 Historia",
+    "founded": 1864,
+    "highlights": [
+      "Fundado como Escuela de Artes y Oficios en Lima.",
+      "Durante la Guerra del Pacífico fabricó cañones para la defensa nacional.",
+      "En 1905 se reinstaló bajo el presidente José Pardo y Barreda.",
+      "Ha tenido varios nombres: Politécnico Nacional (1945), Instituto Tecnológico Nacional (1970), Instituto Superior Tecnológico Público José Pardo (1983).",
+      "Ha formado destacados científicos y técnicos como Pedro Paulet y Santiago Antúnez de Mayolo."
+    ]
+  },
+
+  "mission": {
+    "title": "🎯 Misión",
+    "description": "Formar profesionales técnicos competentes, emprendedores e innovadores en el campo de la tecnología, comprometidos con el desarrollo productivo e industrial."
+  },
+
+  "vision": {
+    "title": "👁️ Visión",
+    "description": "Al 2031, ser un instituto líder en excelencia educativa, formando profesionales técnicos competitivos, innovadores y emprendedores."
+  },
+
+  "infrastructure": {
+    "title": "🏢 Infraestructura",
+    "location": "Av. Miguel Grau 620, La Victoria, Lima - Perú",
+    "facilities": [
+      "Laboratorios modernos",
+      "Talleres especializados",
+      "Tecnología de última generación"
+    ],
+    "hours": "Lunes a Viernes: 08:00 AM - 04:00 PM"
+  },
+  "whyStudyHere": {
+    "title": "⭐ ¿Por qué estudiar en José Pardo?",
+    "benefits": [
+      "Carreras técnicas de 3 años con titulación profesional.",
+      "Formación integral con conocimientos técnicos y habilidades blandas.",
+      "Experiencia práctica desde los primeros ciclos.",
+      "Laboratorios y talleres equipados con tecnología moderna.",
+      "Docentes con experiencia en el sector industrial.",
+      "Más de 160 años de trayectoria formando profesionales técnicos."
+    ]
+  }
+}

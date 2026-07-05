@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "💻 Desarrollo de Sistemas de Información",
+    "duration": "3 años",
+    "degree": "Profesional Técnico",
+    "shift": "Diurno",
+    "description": "Forma profesionales capaces de analizar, diseñar, desarrollar e implementar soluciones de software.",
+    "careerField": [
+      "Empresas de software",
+      "Bancos",
+      "Hospitales",
+      "Startups",
+      "Trabajo independiente"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "⚡ Electricidad Industrial",
+    "duration": "3 años",
+    "degree": "Profesional Técnico",
+    "shift": "Diurno",
+    "description": "Forma profesionales para instalar, operar y mantener sistemas eléctricos industriales.",
+    "careerField": [
+      "Plantas industriales",
+      "Empresas eléctricas",
+      "Minería",
+      "Construcción",
+      "Servicios de mantenimiento"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "🤖 Electrónica Industrial",
+    "duration": "3 años",
+    "degree": "Profesional Técnico",
+    "shift": "Diurno",
+    "description": "Especialidad enfocada en automatización, control y mantenimiento de equipos electrónicos industriales.",
+    "careerField": [
+      "Automatización",
+      "Control de procesos",
+      "Telecomunicaciones",
+      "Industria manufacturera",
+      "Servicios técnicos"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "🚗 Mecánica Automotriz",
+    "duration": "3 años",
+    "degree": "Profesional Técnico",
+    "shift": "Diurno",
+    "description": "Capacita en diagnóstico, mantenimiento y reparación de vehículos modernos.",
+    "careerField": [
+      "Concesionarios",
+      "Talleres mecánicos",
+      "Empresas de transporte",
+      "Fabricantes de autos",
+      "Servicios independientes"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "🏗 Construcción Civil",
+    "duration": "3 años",
+    "degree": "Profesional Técnico",
+    "shift": "Diurno",
+    "description": "Forma profesionales para participar en proyectos de infraestructura y edificaciones.",
+    "careerField": [
+      "Constructoras",
+      "Empresas de infraestructura",
+      "Municipalidades",
+      "Supervisión de obras",
+      "Consultoría técnica"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "⚙ Mecánica de Producción",
+    "duration": "3 años",
+    "degree": "Profesional Técnico",
+    "shift": "Diurno",
+    "description": "Especialidad orientada a procesos de fabricación y producción industrial.",
+    "careerField": [
+      "Industrias manufactureras",
+      "Metalurgia",
+      "Plantas de producción",
+      "Automatización",
+      "Servicios técnicos"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "🔩 Metalurgia",
+    "duration": "3 años",
+    "degree": "Profesional Técnico",
+    "shift": "Diurno",
+    "description": "Forma profesionales en procesos de extracción, transformación y tratamiento de metales.",
+    "careerField": [
+      "Minería",
+      "Fundiciones",
+      "Industrias metalúrgicas",
+      "Laboratorios de materiales",
+      "Consultoría técnica"
+    ]
+  }
+]

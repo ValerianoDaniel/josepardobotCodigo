@@ -1,0 +1,12 @@
+{
+    "title": "📍 Ubicación",
+
+    "address": "Av. Miguel Grau 620, La Victoria 15033, Lima - Perú",
+
+    "schedule": "Lunes a Viernes\n08:00 AM - 04:00 PM",
+
+    "coordinates": {
+        "latitude": -12.059352316869159,
+        "longitude": -77.02598813066473
+    }
+}
